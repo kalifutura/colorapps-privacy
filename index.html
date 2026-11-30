@@ -1,1 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ColorApps - Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #e5e7eb;
+      --accent: #1e88e5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #181b21;
+        --text: #e6edf3;
+        --muted: #9aa4b2;
+        --border: #2a2f3a;
+        --accent: #64b5f6;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .app-title {
+      margin: 0;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+    .dev-name {
+      margin: 2px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    h2 {
+      font-size: 1.05rem;
+      margin: 24px 0 8px;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    a {
+      color: var(--accent);
+      word-break: break-all;
+    }
+    .updated {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="header">
+      <div>
+        <h1 class="app-title">ColorApps</h1>
+        <p class="dev-name">Developer: kalifutura</p>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-ja" onclick="setLang('ja')">日本語</button>
+      </div>
+    </div>
 
+    <!-- English -->
+    <section id="content-en">
+      <p><strong>Privacy Policy</strong></p>
+      <p>ColorApps ("the App") respects your privacy and is designed to work completely offline on your device.</p>
+
+      <h2>1. Data Collection and Sharing</h2>
+      <p>The App does not collect, store, transmit, or share any personal information, device identifiers, or usage analytics with the developer or any third parties. All app icon color analysis and settings are processed and stored locally on your device.</p>
+
+      <h2>2. App List Access</h2>
+      <p>To categorize and launch installed applications by color, the App queries the list of launchable apps installed on your device. This information is used solely for displaying and organizing apps within the App and never leaves your device.</p>
+
+      <h2>3. Changes to This Policy</h2>
+      <p>This Privacy Policy may be updated from time to time. Any changes will be posted on this page.</p>
+
+      <h2>4. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact:<br />
+      <a href="mailto:kalifuturaapps@gmail.com">kalifuturaapps@gmail.com</a></p>
+
+      <p class="updated">Last updated: November 30, 2026</p>
+    </section>
+
+    <!-- Japanese -->
+    <section id="content-ja" class="hidden" lang="ja">
+      <p><strong>プライバシーポリシー</strong></p>
+      <p>ColorApps（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、端末内のみで完結して動作するよう設計されています。</p>
+
+      <h2>1. 情報の収集および外部送信について</h2>
+      <p>本アプリは、個人情報、端末識別子、利用状況データなどを開発者または第三者へ収集・送信・共有することは一切ありません。アイコンの色解析結果や手動設定などのデータは、すべてお使いの端末内にのみ保存されます。</p>
+
+      <h2>2. インストール済みアプリ一覧の取得について</h2>
+      <p>本アプリは、端末内のアプリを色ごとに分類・起動する機能を提供するため、起動可能なアプリ一覧を取得します。この情報はアプリ内での表示および整理のみに使用され、端末の外部へ送信されることはありません。</p>
+
+      <h2>3. プライバシーポリシーの変更</h2>
+      <p>本ポリシーの内容は必要に応じて改定されることがあります。変更後の内容は本ページに掲載します。</p>
+
+      <h2>4. お問い合わせ</h2>
+      <p>本ポリシーに関するお問い合わせは、以下の連絡先までお願いいたします。<br />
+      <a href="mailto:kalifuturaapps@gmail.com">kalifuturaapps@gmail.com</a></p>
+
+      <p class="updated">最終更新日：2026年11月30日</p>
+    </section>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-ja').classList.toggle('hidden', lang !== 'ja');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+      document.documentElement.lang = lang;
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('ja')) {
+      setLang('ja');
+    }
+  </script>
+</body>
+</html>
